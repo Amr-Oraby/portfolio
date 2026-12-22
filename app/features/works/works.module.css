@@ -82,6 +82,7 @@
 .projectCard2 { transition-delay: 0.36s; }
 .projectCard3 { transition-delay: 0.48s; }
 .projectCard4 { transition-delay: 0.56s; }
+.projectCard5 { transition-delay: 0.64s; }
 
 /* ── In-View Active State ───────────────────────────────── */
 .inView .sectionBadge,

@@ -14,12 +14,22 @@ import {
   type CarouselApi,
 } from "@/components/ui/carousel";
 
-const ALL_CATEGORIES = ["ALL", "E-COMMERCE", "BOOKING SYSTEM"] as const;
+const ALL_CATEGORIES = ["ALL", "REALTIME", "E-COMMERCE", "BOOKING SYSTEM"] as const;
 type Category = (typeof ALL_CATEGORIES)[number];
 
 const projects: Project[] = [
   {
     index: "01",
+    category: "REALTIME",
+    title: "Razeen Auctions",
+    description:
+      "Bilingual (Arabic RTL / English) live car auction and direct-sale marketplace featuring real-time bidding with Socket.IO, wallet deposits, online payments, and FCM push notifications.",
+    tags: ["NEXT.JS", "TYPESCRIPT", "SOCKET.IO", "FCM", "RTL"],
+    link: "https://razeen-auctions.vercel.app",
+    image: "/images/razeeen-bg.webp",
+  },
+  {
+    index: "02",
     category: "E-COMMERCE",
     title: "Isaria Fragrances",
     description:
@@ -29,7 +39,7 @@ const projects: Project[] = [
     image: "/images/pr1.png",
   },
   {
-    index: "02",
+    index: "03",
     category: "BOOKING SYSTEM",
     title: "Almoatamer",
     description:
@@ -39,7 +49,7 @@ const projects: Project[] = [
     image: "/images/pr2.png",
   },
   {
-    index: "03",
+    index: "04",
     category: "E-COMMERCE",
     title: "PlatesHub",
     description:
@@ -49,7 +59,7 @@ const projects: Project[] = [
     image: "/images/pr3.png",
   },
   {
-    index: "04",
+    index: "05",
     category: "E-COMMERCE",
     title: "Tamrna",
     description:
